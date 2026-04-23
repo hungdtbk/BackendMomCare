@@ -1,0 +1,5 @@
+Flask==3.1.0
+firebase-admin==6.7.0
+firebase-functions==0.5.0
+python-dotenv==1.0.1
+tzdata>=2024.1
